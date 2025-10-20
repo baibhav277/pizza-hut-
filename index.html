@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pizza Hut</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Header Section -->
+  <header class="header">
+    <div class="container">
+      <div class="logo">🍕 Pizza Hut</div>
+
+      <nav class="nav" id="navbar">
+        <ul class="nav-links">
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Menu</a></li>
+          <li><a href="#">Deals</a></li>
+          <li><a href="#">Locations</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+        <a href="#" class="order-btn">Order Now</a>
+      </nav>
+
+      <!-- Hamburger Icon -->
+      <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+<section class="hero">
+  <div class="hero-content">
+    <h1>Hot, Fresh Pizza Delivered Fast 🍕</h1>
+    <p>Satisfy your cravings with the best deals and fastest delivery in town.</p>
+    <a href="#" class="hero-btn">Start Your Order</a>
+  </div>
+</section>
+
+<!-- Featured Deals Section -->
+<section class="deals">
+  <div class="container">
+    <h2 class="section-title">🔥 Featured Deals & Combos</h2>
+    <div class="deals-grid">
+      
+      <!-- Deal Card 1 -->
+      <div class="deal-card">
+        <img src="images/pizza 2.jpg" alt="Family Feast Pizza">
+        <h3>Family Feast</h3>
+        <p>2 Large Pizzas + Breadsticks + 2L Drink. Perfect for sharing!</p>
+        <a href="#" class="deal-btn">Order Now</a>
+      </div>
+
+      <!-- Deal Card 2 -->
+      <div class="deal-card">
+        <img src="images/pizza 3.jpg" alt="Cheesy Combo">
+        <h3>Cheesy Combo</h3>
+        <p>Cheese Lovers Delight + Garlic Bread + Free Dips.</p>
+        <a href="#" class="deal-btn">Order Now</a>
+      </div>
+
+      <!-- Deal Card 3 -->
+      <div class="deal-card">
+        <img src="images/pizza 4.jpg" alt="Personal Box">
+        <h3>Personal Box</h3>
+        <p>1 Personal Pizza + Choco Lava Cake. Just for you.</p>
+        <a href="#" class="deal-btn">Order Now</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Pizza Builder Preview Section -->
+<section class="builder">
+  <div class="container builder-content">
+    <div class="builder-text">
+      <h2>Create Your Perfect Pizza</h2>
+      <p>Build it your way in 3 easy steps: choose the crust, load it with your favorite toppings, and customize every bite.</p>
+      <ul class="builder-steps">
+        <li><span>1.</span> Choose Your Crust</li>
+        <li><span>2.</span> Add Toppings</li>
+        <li><span>3.</span> Make It Yours</li>
+      </ul>
+      <a href="#" class="builder-btn">Start Building</a>
+    </div>
+    <div class="builder-image">
+      <img src="images/pizza 5.jpg" alt="Build your own pizza">
+    </div>
+  </div>
+</section>
+
+<!-- Customer Testimonials Section -->
+<section class="testimonials">
+  <div class="container">
+    <h2 class="section-title">What Our Customers Say</h2>
+    <div class="testimonials-grid">
+
+      <!-- Testimonial 1 -->
+      <div class="testimonial-card">
+        <div class="avatar">👩</div>
+        <h3>Sarah M.</h3>
+        <div class="stars">★★★★★</div>
+        <p>“The crust was crispy, the cheese was gooey, and the delivery was right on time. 10/10!”</p>
+      </div>
+
+      <!-- Testimonial 2 -->
+      <div class="testimonial-card">
+        <div class="avatar">👨</div>
+        <h3>Jake R.</h3>
+        <div class="stars">★★★★☆</div>
+        <p>“Great taste and portion size. The spicy sauce hit the spot!”</p>
+      </div>
+
+      <!-- Testimonial 3 -->
+      <div class="testimonial-card">
+        <div class="avatar">👩‍🦱</div>
+        <h3>Lena K.</h3>
+        <div class="stars">★★★★★</div>
+        <p>“My go-to pizza place! Always hot and fresh. Love the deals too.”</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- App Promotion Section -->
+<section class="app-promo">
+  <div class="container app-promo-content">
+    
+    <!-- Left: Image -->
+    <div class="app-image">
+      <img src="images/pizza 2.jpg" alt="Pizza Hut App">
+    </div>
+
+    <!-- Right: Text + Buttons -->
+    <div class="app-text">
+      <h2>Order on the Go</h2>
+      <p>Get your favorite pizza faster with the Pizza Hut app. Track orders, find deals, and reorder in just a tap!</p>
+      <div class="store-buttons">
+        <a href="#" class="store-btn android">📱 Get it on Android</a>
+        <a href="#" class="store-btn ios">🍏 Download on iOS</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+<!-- Find a Pizza Hut Near You Section -->
+<section class="find-store">
+  <div class="container">
+    <h2 class="section-title">Find a Pizza Hut Near You</h2>
+    <p class="find-desc">Enter your city or ZIP code to discover the nearest Pizza Hut and start your order.</p>
+
+    <div class="find-form">
+      <input type="text" placeholder="Enter city or pin code ..." />
+      <button class="find-btn">Search</button>
+      <button class="location-btn">📍 Use My Location</button>
+    </div>
+
+    <!-- Google Maps Embed -->
+    <div class="map-container">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.0865739490714!2d-122.4194152846815!3d37.77492977975933!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80858064df2e181f%3A0x80f6590a9fcbfe7a!2sPizza%20Hut!5e0!3m2!1sen!2sus!4v1600000000000"
+        width="100%"
+        height="350"
+        style="border:0;"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+  </div>
+</section>
+<!-- Newsletter Signup / Deal Alerts Section -->
+<section class="newsletter">
+  <div class="container newsletter-content">
+    <h2>🍕 Get Hot Deals Delivered!</h2>
+    <p>Sign up to receive exclusive offers, new menu alerts, and discount coupons directly to your inbox.</p>
+
+    <form class="newsletter-form">
+      <input type="email" placeholder="Enter your email address" required />
+      <button type="submit">Subscribe</button>
+    </form>
+  </div>
+</section>
+<!-- Footer Section -->
+<footer class="footer">
+  <div class="container footer-content">
+
+    <!-- Left: Logo & Copyright -->
+    <div class="footer-left">
+      <h3>🍕 Pizza Hut</h3>
+      <p>&copy; 2025 Pizza Hut. All rights reserved.</p>
+    </div>
+
+    <!-- Center: Footer Links -->
+    <div class="footer-links">
+      <a href="#">Menu</a>
+      <a href="#">Deals</a>
+      <a href="#">Locations</a>
+      <a href="#">Contact</a>
+    </div>
+
+    <!-- Right: Social Media -->
+    <div class="footer-socials">
+      <a href="#" title="Facebook">📘</a>
+      <a href="#" title="Instagram">📸</a>
+      <a href="#" title="Twitter / X">🐦</a>
+    </div>
+
+  </div>
+</footer>
+
+
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const navbar = document.getElementById('navbar');
+
+    hamburger.addEventListener('click', () => {
+      navbar.classList.toggle('active');
+    });
+  </script>
+
+</body>
+</html>
